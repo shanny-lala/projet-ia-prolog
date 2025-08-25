@@ -1,6 +1,6 @@
 # 🕵️‍♂️ Système Expert d'Enquête Policière en Prolog
 
-Ce projet est une application d'intelligence artificielle développée dans le cadre du cours Inteligence Artificielle MI IG. Il utilise la programmation logique avec SWI-Prolog pour simuler un système expert capable de résoudre des enquêtes criminelles basées sur un ensemble de faits et de règles.
+Ce projet est une application d'intelligence artificielle développée dans le cadre du cours Intelligence Artificielle MI IG. Il utilise la programmation logique avec SWI-Prolog pour simuler un système expert capable de résoudre des enquêtes criminelles basées sur un ensemble de faits et de règles.
 
 ## Auteur
 
