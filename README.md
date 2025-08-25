@@ -5,7 +5,7 @@ Ce projet est une application d'intelligence artificielle développée dans le c
 ## Auteur
 
 * **Nom** : Shanny RAHAJARASONY
-* **Email** : rahajarasony47@gmail.com
+* **Email** : rahajarasony01@gmail.com
 
 ## 🚀 Fonctionnalités
 
